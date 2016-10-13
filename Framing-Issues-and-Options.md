@@ -1,4 +1,4 @@
-**Talking Points, Dazza Greenwood**
+**Talking Points, [Dazza Greenwood](http://dazzagreenwood.com/bio.html)**
 * October 18th
 
 #  Blockchain Definition
