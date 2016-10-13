@@ -15,7 +15,7 @@ a term in a contract that provides for automatic performance of the requirements
 
 #  Proposed Substantive Law
 
-For purposes of this title, a signature that is secured through blockchain technology shall be considered to be in electronic form, and shall be considered to be an electronic signature, but only if the signature is composed
+For purposes of this title, a signature that is secured through blockchain technology shall be considered to be in electronic form, and **shall be considered to be an electronic signature, but only if** the signature is composed
 of—
 ‘‘(1) a personal identification number; and
 ‘‘(2) either—
